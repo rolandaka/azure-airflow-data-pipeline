@@ -1,0 +1,17 @@
+2026-11-26 18:28:10 - weather_pipeline - INFO - Start extraction for date: 2026-11-26
+2026-11-26 18:28:56 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-11-26 18:28:56 - weather_pipeline - INFO - Fetched data for Singapore
+2026-11-26 18:28:56 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-11-26 18:28:57 - weather_pipeline - INFO - Fetched data for London
+2026-11-26 18:31:49 - weather_pipeline - INFO - Start extraction for date: 2026-11-26
+2026-11-26 18:31:55 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-11-26 18:31:55 - weather_pipeline - INFO - Fetched data for Singapore
+2026-11-26 18:31:56 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-11-26 18:31:56 - weather_pipeline - INFO - Fetched data for London
+2026-11-26 18:31:59 - weather_pipeline - INFO - Saved 4 records to /home/lenovo/azure-airflow-data-pipeline/data/raw/date=2026-11-26/weather.parquet
+2026-11-26 18:41:27 - weather_pipeline - INFO - Start extraction for date: 2026-11-26
+2026-11-26 18:41:28 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-11-26 18:41:28 - weather_pipeline - INFO - Fetched data for Singapore
+2026-11-26 18:41:28 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-11-26 18:41:28 - weather_pipeline - INFO - Fetched data for London
+2026-11-26 18:41:28 - weather_pipeline - INFO - Saved 4 records to /home/lenovo/azure-airflow-data-pipeline/data/raw/date=2026-11-26/weather.parquet
