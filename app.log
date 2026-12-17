@@ -15,3 +15,82 @@
 2026-11-26 18:41:28 - weather_pipeline - INFO - Fetched data for Tokyo
 2026-11-26 18:41:28 - weather_pipeline - INFO - Fetched data for London
 2026-11-26 18:41:28 - weather_pipeline - INFO - Saved 4 records to /home/lenovo/azure-airflow-data-pipeline/data/raw/date=2026-11-26/weather.parquet
+2026-12-05 08:51:48 - weather_pipeline - INFO - ===== Starting Weather Pipeline for 2026-12-05 =====
+2026-12-05 08:51:48 - weather_pipeline - INFO - Start extraction for date: 2026-12-05
+2026-12-05 08:51:49 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-12-05 08:51:49 - weather_pipeline - INFO - Fetched data for Singapore
+2026-12-05 08:51:49 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-12-05 08:51:50 - weather_pipeline - INFO - Fetched data for London
+2026-12-05 08:51:51 - weather_pipeline - INFO - Saved 4 records to /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 08:51:51 - weather_pipeline - INFO - Reading Parquet file from /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 08:59:02 - weather_pipeline - INFO - ===== Starting Weather Pipeline for 2026-12-05 =====
+2026-12-05 08:59:02 - weather_pipeline - INFO - Start extraction for date: 2026-12-05
+2026-12-05 08:59:05 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-12-05 08:59:05 - weather_pipeline - INFO - Fetched data for Singapore
+2026-12-05 08:59:05 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-12-05 08:59:05 - weather_pipeline - INFO - Fetched data for London
+2026-12-05 08:59:07 - weather_pipeline - INFO - Saved 4 records to /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 08:59:07 - weather_pipeline - INFO - Reading Parquet file from /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 09:03:02 - weather_pipeline - INFO - ===== Starting Weather Pipeline for 2026-12-05 =====
+2026-12-05 09:03:02 - weather_pipeline - INFO - Start extraction for date: 2026-12-05
+2026-12-05 09:03:16 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-12-05 09:03:16 - weather_pipeline - INFO - Fetched data for Singapore
+2026-12-05 09:03:17 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-12-05 09:03:17 - weather_pipeline - INFO - Fetched data for London
+2026-12-05 09:03:18 - weather_pipeline - INFO - Saved 4 records to /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 09:03:18 - weather_pipeline - INFO - Reading Parquet file from /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 09:23:26 - weather_pipeline - INFO - ===== Starting Weather Pipeline for 2026-12-05 =====
+2026-12-05 09:23:26 - weather_pipeline - INFO - Start extraction for date: 2026-12-05
+2026-12-05 09:23:27 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-12-05 09:23:28 - weather_pipeline - INFO - Fetched data for Singapore
+2026-12-05 09:23:28 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-12-05 09:23:28 - weather_pipeline - INFO - Fetched data for London
+2026-12-05 09:23:29 - weather_pipeline - INFO - Saved 4 records to /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 09:23:29 - weather_pipeline - INFO - Reading Parquet file from /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 09:31:25 - weather_pipeline - INFO - ===== Starting Weather Pipeline for 2026-12-05 =====
+2026-12-05 09:31:25 - weather_pipeline - INFO - Start extraction for date: 2026-12-05
+2026-12-05 09:31:25 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-12-05 09:31:26 - weather_pipeline - INFO - Fetched data for Singapore
+2026-12-05 09:31:26 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-12-05 09:31:26 - weather_pipeline - INFO - Fetched data for London
+2026-12-05 09:31:32 - weather_pipeline - INFO - Saved 4 records to /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 09:31:32 - weather_pipeline - INFO - Reading Parquet file from /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 10:20:10 - weather_pipeline - INFO - ===== Starting Weather Pipeline for 2026-12-05 =====
+2026-12-05 10:20:10 - weather_pipeline - INFO - Start extraction for date: 2026-12-05
+2026-12-05 10:20:11 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-12-05 10:20:11 - weather_pipeline - INFO - Fetched data for Singapore
+2026-12-05 10:20:12 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-12-05 10:20:12 - weather_pipeline - INFO - Fetched data for London
+2026-12-05 10:20:12 - weather_pipeline - INFO - Saved 4 records to /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 10:20:12 - weather_pipeline - INFO - Reading Parquet file from /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 10:28:48 - weather_pipeline - INFO - ===== Starting Weather Pipeline for 2026-12-05 =====
+2026-12-05 10:28:48 - weather_pipeline - INFO - Start extraction for date: 2026-12-05
+2026-12-05 10:28:51 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-12-05 10:28:51 - weather_pipeline - INFO - Fetched data for Singapore
+2026-12-05 10:28:52 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-12-05 10:28:52 - weather_pipeline - INFO - Fetched data for London
+2026-12-05 10:28:53 - weather_pipeline - INFO - Saved 4 records to /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 10:28:53 - weather_pipeline - INFO - Reading Parquet file from /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 10:28:54 - weather_pipeline - INFO - Successfully cleared existing records for weather_date = 2026-12-05
+2026-12-05 14:48:29 - weather_pipeline - INFO - ===== Starting Weather Pipeline for 2026-12-05 =====
+2026-12-05 14:48:29 - weather_pipeline - INFO - Start extraction for date: 2026-12-05
+2026-12-05 14:48:33 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-12-05 14:48:33 - weather_pipeline - INFO - Fetched data for Singapore
+2026-12-05 14:48:33 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-12-05 14:48:34 - weather_pipeline - INFO - Fetched data for London
+2026-12-05 14:48:35 - weather_pipeline - INFO - Saved 4 records to /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 14:48:35 - weather_pipeline - INFO - Reading Parquet file from /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-05/weather.parquet
+2026-12-05 14:48:37 - weather_pipeline - INFO - Successfully cleared existing records for weather_date = 2026-12-05
+2026-12-05 14:48:37 - weather_pipeline - INFO - Successfully loaded 4 rows to daily_weather
+2026-12-05 14:48:37 - weather_pipeline - INFO - ===== Pipeline Finished | Rows Loaded 4 =====
+2026-12-05 14:52:45 - weather_pipeline - INFO - ===== Starting Weather Pipeline for 2026-12-06 =====
+2026-12-05 14:52:45 - weather_pipeline - INFO - Start extraction for date: 2026-12-06
+2026-12-05 14:52:46 - weather_pipeline - INFO - Fetched data for Phnom Penh
+2026-12-05 14:52:46 - weather_pipeline - INFO - Fetched data for Singapore
+2026-12-05 14:52:46 - weather_pipeline - INFO - Fetched data for Tokyo
+2026-12-05 14:52:46 - weather_pipeline - INFO - Fetched data for London
+2026-12-05 14:52:47 - weather_pipeline - INFO - Saved 4 records to /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-06/weather.parquet
+2026-12-05 14:52:47 - weather_pipeline - INFO - Reading Parquet file from /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/data/raw/date=2026-12-06/weather.parquet
+2026-12-05 14:52:49 - weather_pipeline - INFO - Successfully cleared existing records for weather_date = 2026-12-06
+2026-12-05 14:52:49 - weather_pipeline - INFO - Successfully loaded 4 rows to daily_weather
+2026-12-05 14:52:49 - weather_pipeline - INFO - ===== Pipeline Finished | Rows Loaded 4 =====

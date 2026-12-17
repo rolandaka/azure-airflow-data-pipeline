@@ -25,4 +25,4 @@ RUN pip install --no-cache-dir --no-deps .
 RUN useradd -m appuser && mkdir -p /app/data && chown -R appuser:appuser /app
 USER appuser
 
-ENTRYPOINT ["python", "-m", "src.main"]
+ENTRYPOINT ["python", "-m", "src.setup"]

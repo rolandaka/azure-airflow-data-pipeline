@@ -1,0 +1,25 @@
+[project]
+name = "azure-airflow-data-pipeline"
+version = "0.1.0"
+description = "End-to-end weather data pipeline using Python, dbt, Airflow, and Azure."
+requires-python = ">=3.11"
+dependencies = [
+    "requests",
+    "python-dotenv",
+    "pandas",
+    "pyarrow",
+    "sqlalchemy",
+    "psycopg[binary]",
+    "psycopg-binary"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "requests-mock",
+    "ruff",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

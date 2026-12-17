@@ -4,7 +4,7 @@ Daily weather ETL: fetch city weather from the Open-Meteo API, write a Parquet f
 
 ## Prerequisites
 
-- Python 3.14 or newer
+- Python 3.14 or newer (or Docker)
 - A reachable PostgreSQL database
 
 ## Install
@@ -21,12 +21,26 @@ python -m pip install -e ".[dev]"
 
 On macOS or Linux, activate the virtual environment with `source .venv/bin/activate`.
 
+## Test and lint
+
+Run the test suite (tests live in `tests/`):
+
+```powershell
+python -m pytest
+```
+
+Check code style with ruff:
+
+```powershell
+ruff check .
+```
+
 ## Configure
 
 Create a `.env` file in the project root. `src/config.py` loads it at startup.
 
 ```env
-API_BASE_URL=https://api.open-meteo.com/v1/forecast
+API_BASE_URL=https://open-meteo.com
 DATA_DIR=data/raw
 
 DB_USER=postgres
@@ -63,3 +77,37 @@ python setup.py --date 2026-11-28
 ```
 
 `--date` must be `YYYY-MM-DD`. The pipeline writes `data/raw/date=<YYYY-MM-DD>/weather.parquet`, replaces any existing rows for that date in `raw.daily_weather`, and appends the new rows. Logs go to the console and to `app.log`.
+
+## Run with Docker
+
+You can also build and run the pipeline inside a Docker container using the provided `Dockerfile` (based on `python:3.11-slim`).
+
+### Build the image
+
+From the project root:
+
+```powershell
+docker build -t weather-pipeline:latest .
+```
+
+### Run the container
+
+Run the pipeline for today (UTC) using your `.env` file:
+
+```powershell
+docker run --rm --env-file .env weather-pipeline:latest
+```
+
+> **Note:** If PostgreSQL is running locally on your host machine rather than in another container, set `DB_HOST=host.docker.internal` in your `.env` file (or pass `-e DB_HOST=host.docker.internal` to `docker run`).
+
+To run for a specific date, override the default `CMD` (`python -m src.main`) with the `--date` flag:
+
+```powershell
+docker run --rm --env-file .env weather-pipeline:latest python -m src.main --date 2026-11-28
+```
+
+To persist the generated Parquet files (`data/raw`) and `app.log` to your host machine, mount a volume to `/app/data`:
+
+```powershell
+docker run --rm --env-file .env -v "\${PWD}/data:/app/data" weather-pipeline:latest
+```
