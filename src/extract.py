@@ -1,4 +1,4 @@
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import pandas as pd
@@ -27,32 +27,45 @@ def create_session() -> requests.Session:
 
 
 def fetch_city_weather(session: requests.Session, city: dict, target_date: str) -> dict:
-    params = {
-        "latitude": city["lat"],
-        "longitude": city["long"],
-        "daily": "temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max",
-        "timezone": "UTC",
-        "start_date": target_date,
-        "end_date": target_date,
-    }
+    try:
+        params = {
+            "latitude": city["lat"],
+            "longitude": city["long"],
+            "daily": "temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max",
+            "timezone": "UTC",
+            "start_date": target_date,
+            "end_date": target_date,
+        }
 
-    response = session.get(Config.api_url, params=params, timeout=10)
-    response.raise_for_status()
-    payload = response.json()
+        response = session.get(Config.api_url, params=params, timeout=10)
+        response.raise_for_status()
+        payload = response.json()
 
-    daily = payload.get("daily", {})
-    return {
-        "city_id": city["city_id"],
-        "city_name": city["name"],
-        "latitude": city["lat"],
-        "longitude": city["long"],
-        "weather_date": target_date,
-        "temp_max_c": daily["temperature_2m_max"][0],
-        "temp_min_c": daily["temperature_2m_min"][0],
-        "precipitation_mm": daily["precipitation_sum"][0],
-        "wind_speed_max_kmh": daily["wind_speed_10m_max"][0],
-        "ingested_at_utc": datetime.now(timezone.utc).isoformat(),
-    }
+        daily = payload.get("daily")
+        if not isinstance(daily, dict):
+            raise TypeError("Expected 'daily' payload to be a dictionary")
+
+        return {
+            "city_id": city["city_id"],
+            "city_name": city["name"],
+            "latitude": float(city["lat"]),
+            "longitude": float(city["long"]),
+            "weather_date": target_date,
+            "temp_max_c": daily["temperature_2m_max"][0],
+            "temp_min_c": daily["temperature_2m_min"][0],
+            "precipitation_mm": daily["precipitation_sum"][0],
+            "wind_speed_max_kmh": daily["wind_speed_10m_max"][0],
+            "ingested_at_utc": datetime.now(UTC).isoformat(),
+        }
+    except (KeyError, AttributeError, ValueError, IndexError, TypeError) as exc:
+        city_name = (
+            city.get("name", "Unknown")
+            if isinstance(city, dict)
+            else "Invalid city object"
+        )
+        raise ValueError(
+            f"Malformed data or schema error for city '{city_name}': {exc}"
+        ) from exc
 
 
 def extract_weather(target_date: str) -> Path:
@@ -61,12 +74,18 @@ def extract_weather(target_date: str) -> Path:
     records = []
 
     for city in Config.CITIES:
+        city_name = (
+            city.get("name", "Unknown") if isinstance(city, dict) else "Invalid city"
+        )
         try:
             record = fetch_city_weather(session, city, target_date)
             records.append(record)
-            logger.info(f"Fetched data for {city['name']}")
+            logger.info(f"Fetched data for {city_name}")
         except requests.RequestException as exc:
-            logger.error(f"Failed to fetch data for {city['name']}: {exc}")
+            logger.error(f"Network/HTTP error fetching data for {city_name}: {exc}")
+            raise
+        except (KeyError, AttributeError, ValueError) as exc:
+            logger.error(f"Data parsing/validation error for {city_name}: {exc}")
             raise
 
     df = pd.DataFrame(records)
@@ -80,5 +99,5 @@ def extract_weather(target_date: str) -> Path:
 
 
 if __name__ == "__main__":
-    today_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    today_utc = datetime.now(UTC).strftime("%Y-%m-%d")
     extract_weather(target_date=today_utc)
