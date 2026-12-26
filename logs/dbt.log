@@ -1,0 +1,213 @@
+[0m20:05:05.237693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x787652782270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7876545aca50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x787650fc3890>]}
+
+
+============================== 20:05:05.382364 | fac2e9a0-81cc-4d1a-aa24-9b07da0af6b6 ==============================
+[0m20:05:05.382364 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:05:05.499615 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'partial_parse': 'True', 'profiles_dir': '/home/lenovo/.dbt', 'warn_error': 'None', 'cache_selected_only': 'False', 'version_check': 'True', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'empty': 'None', 'log_path': 'logs', 'fail_fast': 'False', 'static_parser': 'True', 'quiet': 'False', 'target_path': 'None', 'hints_enabled': 'True', 'use_colors': 'True', 'printer_width': '80', 'maximum_seed_size_mib': '1', 'use_experimental_parser': 'False', 'no_print': 'None', 'debug': 'False', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt init', 'log_cache_events': 'False'}
+[0m20:05:05.864324 [debug] [MainThread]: Tracking: tracking
+[0m20:05:06.322895 [info ] [MainThread]: Creating dbt configuration folder at /home/lenovo/.dbt
+[0m20:06:43.456271 [info ] [MainThread]: A project called dbt_project already exists here.
+[0m20:06:44.623450 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 103.016136, "process_in_blocks": "99632", "process_kernel_time": 35.75942, "process_mem_max_rss": "119832", "process_out_blocks": "0", "process_user_time": 16.06938}
+[0m20:06:44.701691 [debug] [MainThread]: Command `dbt init` succeeded at 20:06:44.683490 after 103.22 seconds
+[0m20:06:45.054418 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7876511e6d70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x787650e745f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x787650fe3df0>]}
+[0m20:06:45.126385 [debug] [MainThread]: Flushing usage events
+[0m20:06:49.808533 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:08:07.893039 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7582f76a6270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7582f94bca50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7582f5ee7890>]}
+
+
+============================== 20:08:07.918515 | 2a4965b6-2b46-482e-bb1c-2334e2f9bc6e ==============================
+[0m20:08:07.918515 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:08:07.922531 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'indirect_selection': 'eager', 'debug': 'False', 'hints_enabled': 'True', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'warn_error': 'None', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'quiet': 'False', 'target_path': 'None', 'use_colors': 'True', 'empty': 'None', 'cache_selected_only': 'False', 'introspect': 'True', 'printer_width': '80', 'invocation_command': 'dbt init', 'profiles_dir': '/home/lenovo/.dbt', 'log_path': 'logs', 'partial_parse': 'True', 'write_json': 'True', 'log_format': 'default'}
+[0m20:08:07.928175 [debug] [MainThread]: Tracking: tracking
+[0m20:08:18.429629 [debug] [MainThread]: Starter project path: /home/lenovo/azure-airflow-data-pipeline/.venv/lib/python3.14/site-packages/dbt/include/starter_project
+[0m20:08:18.769480 [info ] [MainThread]: Setting up your profile.
+[0m21:02:18.592226 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77465d986270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77465f7aca50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77465c1c3890>]}
+
+
+============================== 21:02:18.856785 | 49ddccda-da80-44af-bfd4-6a8222ce452f ==============================
+[0m21:02:18.856785 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:02:18.885724 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'quiet': 'False', 'log_path': 'logs', 'invocation_command': 'dbt init', 'hints_enabled': 'True', 'partial_parse': 'True', 'log_cache_events': 'False', 'warn_error': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'empty': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_experimental_parser': 'False', 'profiles_dir': '/home/lenovo/.dbt', 'printer_width': '80', 'write_json': 'True', 'log_format': 'default', 'introspect': 'True', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'no_print': 'None', 'target_path': 'None', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'indirect_selection': 'eager'}
+[0m21:02:18.889633 [debug] [MainThread]: Tracking: tracking
+[0m21:07:15.263870 [debug] [MainThread]: Starter project path: /home/lenovo/azure-airflow-data-pipeline/.venv/lib/python3.14/site-packages/dbt/include/starter_project
+[0m21:07:15.747412 [info ] [MainThread]: Setting up your profile.
+[0m05:01:17.354909 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3dd0582270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3dd23aca50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3dcedc3890>]}
+
+
+============================== 05:01:17.395040 | 2b5958f7-d2f0-4ebe-9180-99237c0ce4ab ==============================
+[0m05:01:17.395040 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m05:01:17.399090 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'profiles_dir': '/home/lenovo/.dbt', 'log_cache_events': 'False', 'log_path': 'logs', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'write_json': 'True', 'target_path': 'None', 'use_colors': 'True', 'log_format': 'default', 'empty': 'None', 'indirect_selection': 'eager', 'maximum_seed_size_mib': '1', 'static_parser': 'True', 'hints_enabled': 'True', 'cache_selected_only': 'False', 'printer_width': '80', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'debug': 'False', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'introspect': 'True', 'version_check': 'True'}
+[0m05:01:17.403053 [debug] [MainThread]: Tracking: tracking
+[0m05:01:37.452868 [debug] [MainThread]: Starter project path: /home/lenovo/azure-airflow-data-pipeline/.venv/lib/python3.14/site-packages/dbt/include/starter_project
+[0m05:01:37.918721 [info ] [MainThread]: Setting up your profile.
+[0m05:16:25.170165 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x745714182270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x745715faca50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7457129bf890>]}
+
+
+============================== 05:16:25.247706 | 6bc24d05-25fb-4b35-bcf1-272fe48f91e9 ==============================
+[0m05:16:25.247706 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m05:16:25.260435 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'printer_width': '80', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'log_path': 'logs', 'invocation_command': 'dbt init', 'log_cache_events': 'False', 'log_format': 'default', 'fail_fast': 'False', 'use_colors': 'True', 'no_print': 'None', 'quiet': 'False', 'hints_enabled': 'True', 'version_check': 'True', 'partial_parse': 'True', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'profiles_dir': '/home/lenovo/.dbt', 'write_json': 'True', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True'}
+[0m05:16:25.265487 [debug] [MainThread]: Tracking: tracking
+[0m05:16:45.272136 [debug] [MainThread]: Starter project path: /home/lenovo/azure-airflow-data-pipeline/.venv/lib/python3.14/site-packages/dbt/include/starter_project
+[0m05:16:48.509990 [info ] [MainThread]: Setting up your profile.
+[0m05:17:59.274117 [info ] [MainThread]: Profile dbt_project written to /home/lenovo/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m05:17:59.543388 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m05:17:59.608811 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m05:17:59.613718 [info ] [MainThread]: python version: 3.14.4
+[0m05:17:59.633955 [info ] [MainThread]: python path: /home/lenovo/azure-airflow-data-pipeline/.venv/bin/python3
+[0m05:17:59.767590 [info ] [MainThread]: os info: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43
+[0m05:18:01.103078 [info ] [MainThread]: Using profiles dir at /home/lenovo/.dbt
+[0m05:18:01.289533 [info ] [MainThread]: Using profiles.yml file at /home/lenovo/.dbt/profiles.yml
+[0m05:18:01.301566 [info ] [MainThread]: Using dbt_project.yml file at /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/dbt_project/dbt_project.yml
+[0m05:18:01.336874 [info ] [MainThread]: adapter type: postgres
+[0m05:18:01.362639 [info ] [MainThread]: adapter version: 1.11.0
+[0m05:18:02.848973 [info ] [MainThread]: Configuration:
+[0m05:18:02.853721 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m05:18:02.864009 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m05:18:02.878663 [info ] [MainThread]: Required dependencies:
+[0m05:18:02.916923 [debug] [MainThread]: Executing "git --help"
+[0m05:18:03.046198 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m05:18:03.049252 [debug] [MainThread]: STDERR: "b''"
+[0m05:18:03.053043 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m05:18:03.057975 [info ] [MainThread]: Connection:
+[0m05:18:03.062736 [info ] [MainThread]:   host: localhost
+[0m05:18:03.076524 [info ] [MainThread]:   port: 5432
+[0m05:18:03.093113 [info ] [MainThread]:   user: de_user
+[0m05:18:03.120189 [info ] [MainThread]:   database: weather_dw
+[0m05:18:03.156883 [info ] [MainThread]:   schema: analytics
+[0m05:18:03.170225 [info ] [MainThread]:   connect_timeout: 10
+[0m05:18:03.179413 [info ] [MainThread]:   role: None
+[0m05:18:03.184800 [info ] [MainThread]:   search_path: None
+[0m05:18:03.282226 [info ] [MainThread]:   keepalives_idle: 0
+[0m05:18:03.306701 [info ] [MainThread]:   sslmode: None
+[0m05:18:03.330530 [info ] [MainThread]:   sslcert: None
+[0m05:18:03.334197 [info ] [MainThread]:   sslkey: None
+[0m05:18:03.354005 [info ] [MainThread]:   sslrootcert: None
+[0m05:18:03.377204 [info ] [MainThread]:   application_name: dbt
+[0m05:18:03.404287 [info ] [MainThread]:   autocommit: False
+[0m05:18:03.418719 [info ] [MainThread]:   retries: 1
+[0m05:18:03.477026 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m05:18:04.943794 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m05:18:06.057457 [debug] [MainThread]: Using postgres connection "debug"
+[0m05:18:06.060944 [debug] [MainThread]: On debug: select 1 as id
+[0m05:18:06.067215 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m05:18:06.159138 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+[0m05:18:06.165955 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m05:18:06.168422 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m05:18:06.174992 [debug] [MainThread]: On debug: No close available on handle
+[0m05:18:06.179618 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m05:18:06.182372 [info ] [MainThread]: [31m1 check failed:[0m
+[0m05:18:06.184897 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m05:18:06.195762 [info ] [MainThread]: Your new dbt project "dbt_project" was created!
+Initialized new project in /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/dbt_project/dbt_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m05:18:06.228890 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m05:18:06.605996 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 102.36337, "process_in_blocks": "89511", "process_kernel_time": 15.734109, "process_mem_max_rss": "134176", "process_out_blocks": "8", "process_user_time": 18.222006}
+[0m05:18:06.624877 [debug] [MainThread]: Command `dbt init` succeeded at 05:18:06.615890 after 102.72 seconds
+[0m05:18:06.636046 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m05:18:06.664118 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x745712be6d70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x745711b3fbf0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x745711b35260>]}
+[0m05:18:06.693944 [debug] [MainThread]: Flushing usage events
+[0m05:18:08.709446 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m09:53:26.010680 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b4584a82270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b45868b0b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b45832c7890>]}
+
+
+============================== 09:53:26.030347 | d197a71b-7b25-4034-8832-d62c429f33d3 ==============================
+[0m09:53:26.030347 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m09:53:26.034837 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_colors': 'True', 'indirect_selection': 'eager', 'write_json': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'invocation_command': 'dbt debug --profiles-dir .', 'maximum_seed_size_mib': '1', 'empty': 'None', 'version_check': 'True', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'introspect': 'True', 'cache_selected_only': 'False', 'log_path': 'logs', 'printer_width': '80', 'debug': 'False', 'hints_enabled': 'True', 'warn_error': 'None', 'no_print': 'None', 'fail_fast': 'False', 'target_path': 'None', 'profiles_dir': '.', 'static_parser': 'True', 'partial_parse': 'True'}
+[0m09:53:26.038358 [debug] [MainThread]: Tracking: tracking
+[0m09:53:26.085774 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m09:53:26.088714 [info ] [MainThread]: python version: 3.14.4
+[0m09:53:26.091212 [info ] [MainThread]: python path: /home/lenovo/azure-airflow-data-pipeline/.venv/bin/python3
+[0m09:53:26.094728 [info ] [MainThread]: os info: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43
+[0m09:53:26.099844 [info ] [MainThread]: Using profiles dir at .
+[0m09:53:26.102518 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m09:53:26.109419 [info ] [MainThread]: Using dbt_project.yml file at /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/dbt_project.yml
+[0m09:53:26.120342 [info ] [MainThread]: Configuration:
+[0m09:53:26.125537 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m09:53:26.129508 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m09:53:26.132339 [info ] [MainThread]: Required dependencies:
+[0m09:53:26.195488 [debug] [MainThread]: Executing "git --help"
+[0m09:53:26.335353 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m09:53:26.338712 [debug] [MainThread]: STDERR: "b''"
+[0m09:53:26.342786 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m09:53:26.347373 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m09:53:26.357356 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m09:53:26.361815 [info ] [MainThread]: dbt looked for a profiles.yml file in ./profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m09:53:26.367311 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/dbt_project.yml> not found
+
+[0m09:53:26.406855 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.61887693, "process_in_blocks": "80544", "process_kernel_time": 6.880054, "process_mem_max_rss": "119860", "process_out_blocks": "0", "process_user_time": 7.415752}
+[0m09:53:26.411983 [debug] [MainThread]: Command `dbt debug` failed at 09:53:26.411520 after 0.65 seconds
+[0m09:53:26.444683 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b45834e6d70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b458317c830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b45832e7f00>]}
+[0m09:53:26.448630 [debug] [MainThread]: Flushing usage events
+[0m09:53:28.096211 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m05:53:14.883263 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c6c30a6270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c6c4ebca50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c6c18e7890>]}
+
+
+============================== 05:53:14.898798 | 7fdea4ce-a7eb-4175-aa85-a322c328f66a ==============================
+[0m05:53:14.898798 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m05:53:14.903045 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'quiet': 'False', 'static_parser': 'True', 'empty': 'None', 'maximum_seed_size_mib': '1', 'profiles_dir': '/home/lenovo/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'no_print': 'None', 'target_path': 'None', 'indirect_selection': 'eager', 'introspect': 'True', 'printer_width': '80', 'invocation_command': 'dbt deps', 'write_json': 'True', 'log_format': 'default', 'hints_enabled': 'True', 'version_check': 'True', 'log_path': 'logs', 'use_experimental_parser': 'False', 'debug': 'False', 'log_cache_events': 'False', 'partial_parse': 'True'}
+[0m05:53:14.906274 [debug] [MainThread]: Tracking: tracking
+[0m05:53:14.909465 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m05:53:14.915519 [debug] [MainThread]: Resource report: {"command_name": "deps", "command_success": false, "command_wall_clock_time": 0.49609184, "process_in_blocks": "16", "process_kernel_time": 2.177831, "process_mem_max_rss": "119300", "process_out_blocks": "8", "process_user_time": 4.199483}
+[0m05:53:14.917812 [debug] [MainThread]: Command `dbt deps` failed at 05:53:14.917470 after 0.50 seconds
+[0m05:53:14.920503 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c6c1b06fd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c6c1af3d10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c6c1907020>]}
+[0m05:53:14.926917 [debug] [MainThread]: Flushing usage events
+[0m05:53:16.206728 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:25:41.524656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e614b986270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e614d75ca50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e614a03b890>]}
+
+
+============================== 19:25:41.547510 | ca139453-bc00-409e-b08f-f3e1ad76627f ==============================
+[0m19:25:41.547510 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:25:41.550992 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt docs generate --profiles-dir .', 'log_path': 'logs', 'cache_selected_only': 'False', 'version_check': 'True', 'profiles_dir': '.', 'indirect_selection': 'eager', 'partial_parse': 'True', 'introspect': 'True', 'static_parser': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'None', 'printer_width': '80', 'maximum_seed_size_mib': '1', 'debug': 'False', 'use_colors': 'True', 'warn_error': 'None', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'no_print': 'None', 'log_format': 'default', 'hints_enabled': 'True', 'target_path': 'None', 'log_cache_events': 'False'}
+[0m19:25:41.561136 [debug] [MainThread]: Tracking: tracking
+[0m19:25:41.566724 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /mnt/c/Users/Lenovo/Documents/azure-airflow-data-pipeline/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m19:25:41.575656 [debug] [MainThread]: Resource report: {"command_name": "generate", "command_success": false, "command_wall_clock_time": 0.38355687, "process_in_blocks": "86800", "process_kernel_time": 2.503817, "process_mem_max_rss": "119872", "process_out_blocks": "0", "process_user_time": 4.786058}
+[0m19:25:41.580696 [debug] [MainThread]: Command `dbt docs generate` failed at 19:25:41.580186 after 0.39 seconds
+[0m19:25:41.584555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e614a1c0d60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e614a1cbad0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e614a08c8d0>]}
+[0m19:25:41.589543 [debug] [MainThread]: Flushing usage events
+[0m19:25:43.033408 [debug] [MainThread]: An error was encountered while trying to flush usage events

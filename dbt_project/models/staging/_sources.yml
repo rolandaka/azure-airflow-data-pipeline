@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Raw weather data ingested daily from the OPEN_METEO Rest API
+    tables:
+      - name: daily_weather
+        description: Daily weather metrics per city partition
+        loaded_at_field: ingested_at_utc
+        freshness:
+          warn_after: {count: 24, period: hour}
+          error_after: {count: 24, period: hour}

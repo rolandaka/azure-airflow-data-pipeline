@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_daily_weather
+    description: "Cleaned and standardized daily weather observations at city-day grain."
+    columns:
+      - name: weather_sk
+        description: "Deterministic surrogate key hashed from city_id and weather_date."
+        tests:
+          - unique
+          - not_null
+      - name: city_id
+        description: "Unique identifier for the monitored city."
+        tests:
+          - not_null
+      - name: weather_date
+        description: "Observation date in UTC"
+        tests:
+          - not_null
+      - name: temp_max_c
+        description: "Maximum daily temperatures at 2 meters in Celcius."
+        tests:
+          - not_null

@@ -80,7 +80,7 @@ python setup.py --date 2026-11-28
 
 ## Run with Docker
 
-You can also build and run the pipeline inside a Docker container using the provided `Dockerfile` (based on `python:3.11-slim`).
+You can also build and run the pipeline inside a Docker container using the provided `Dockerfile` (based on `python:3.11-slim`). The image entrypoint is `python -m src.setup`, which runs the pipeline for today (UTC) by default.
 
 ### Build the image
 
@@ -100,14 +100,64 @@ docker run --rm --env-file .env weather-pipeline:latest
 
 > **Note:** If PostgreSQL is running locally on your host machine rather than in another container, set `DB_HOST=host.docker.internal` in your `.env` file (or pass `-e DB_HOST=host.docker.internal` to `docker run`).
 
-To run for a specific date, override the default `CMD` (`python -m src.main`) with the `--date` flag:
+To run for a specific date, pass `--date` to the entrypoint:
 
 ```powershell
-docker run --rm --env-file .env weather-pipeline:latest python -m src.main --date 2026-11-28
+docker run --rm --env-file .env weather-pipeline:latest --date 2026-11-28
 ```
 
-To persist the generated Parquet files (`data/raw`) and `app.log` to your host machine, mount a volume to `/app/data`:
+To persist the generated Parquet files (`data/raw`) to your host machine, mount a volume to `/app/data`:
 
 ```powershell
-docker run --rm --env-file .env -v "\${PWD}/data:/app/data" weather-pipeline:latest
+docker run --rm --env-file .env -v "${PWD}/data:/app/data" weather-pipeline:latest
+```
+
+### Docker Compose
+
+`docker-compose.yml` defines two services: `postgres` (PostgreSQL 16) and `pipeline`. Compose builds the same `Dockerfile`, points the pipeline at `DB_HOST=postgres`, waits for Postgres to become healthy, and mounts `./data` to `/app/data` so Parquet files are written to the host. The pipeline runs once and exits; Postgres stays running until you tear it down.
+
+Prerequisites: Docker with Compose v2 (`docker compose version`) and a `.env` file in the project root (see [Configure](#configure)). Compose uses `POSTGRES_USER`, `POSTGRES_PASSWORD`, and `POSTGRES_DB` for the database (defaults: `de_user`, `de_password`, `weather_dw`) and overrides the pipeline's `DB_*` connection values, so you can leave the `DB_*` entries in `.env` unchanged. To customize the database, set the `POSTGRES_*` variables in your shell or `.env` before running Compose.
+
+1. Build the image and start Postgres:
+
+```powershell
+docker compose build
+docker compose up -d postgres
+docker compose ps
+```
+
+2. Run the pipeline for today (UTC):
+
+```powershell
+docker compose run --rm pipeline
+```
+
+Run for a specific date:
+
+```powershell
+docker compose run --rm pipeline --date 2026-11-28
+```
+
+Parquet files appear under `data/raw/date=<YYYY-MM-DD>/` on the host. `app.log` is written inside the container only, so rely on the console output for logs. To follow Postgres logs:
+
+```powershell
+docker compose logs -f postgres
+```
+
+Teardown:
+
+```powershell
+docker compose down
+```
+
+This stops and removes the containers and network, but keeps the `postgres_data` volume and `./data`. To also delete the database volume and all Postgres data:
+
+```powershell
+docker compose down -v
+```
+
+To remove locally built images as well:
+
+```powershell
+docker compose down --rmi local
 ```
